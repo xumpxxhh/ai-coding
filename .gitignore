@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Local MCP 配置（仓库里保留 example；真实配置常含密钥）
+**/mcp.config.json
+.cursor/mcp.json
+
+# Build / 产物
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.vercel/
+.vite/
+*.tsbuildinfo
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+*.lcov
+
+# 操作系统
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE / 编辑器（个人工作区配置可选忽略；若团队共享可删对应行）
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.temp
+.cache/

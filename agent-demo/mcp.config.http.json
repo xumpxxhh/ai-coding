@@ -1,0 +1,6 @@
+{
+  "transport": "http",
+  "http": {
+    "url": "http://127.0.0.1:3333/mcp"
+  }
+}
